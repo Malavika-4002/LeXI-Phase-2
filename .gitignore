@@ -1,28 +1,27 @@
-# In gitigore
-# Virtual Environment
+# =========================
+# Virtual environment
+# =========================
 venv/
 
+# =========================
 # Python cache
+# =========================
 __pycache__/
 *.pyc
 
+# =========================
 # VS Code
+# =========================
 .vscode/
 
 # =========================
-# Data & Saved Models
+# LARGE DATA & MODELS (IGNORE COMPLETELY)
 # =========================
+data/processed/
+tokenizer/sentencepiece/
+saved_models/
 
-# Include data folders
-!data/
+# =========================
+# Allow raw data only (optional)
+# =========================
 !data/raw/
-!data/processed/
-
-# Include saved models folder
-!saved_models/
-
-# But still ignore temporary or cache files inside them
-data/**/*.tmp
-data/**/*.log
-saved_models/**/*.tmp
-saved_models/**/*.log
